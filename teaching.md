@@ -18,6 +18,7 @@ Lecture Notes:
 [08](attach/UWM/UWM_PH702_2026Fall_Part08.pdf){:target="_blank"}
 [09](attach/UWM/UWM_PH702_2026Fall_Part09.pdf){:target="_blank"}
 [10](attach/UWM/UWM_PH702_2026Fall_Part10.pdf){:target="_blank"}
+[11](attach/UWM/UWM_PH702_2026Fall_Part11.pdf){:target="_blank"}
 - [PH 724 Data Analysis & Scientific Communication Incorporating Use of Generative AI](attach/UWM/Syllabus_UWM_PH724_2026Fall.pdf){:target="_blank"}  
 Lecture Notes:
 [00](attach/UWM/UWM_PH724_2026Fall_Part00.pdf){:target="_blank"}
