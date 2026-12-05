@@ -35,6 +35,7 @@ Lecture Notes:
 [11](attach/UWM/UWM_PH724_2026Fall_Part11.pdf){:target="_blank"}
 [12](attach/UWM/UWM_PH724_2026Fall_Part12.pdf){:target="_blank"}
 [13](attach/UWM/UWM_PH724_2026Fall_Part13.pdf){:target="_blank"}
+[14](attach/UWM/UWM_PH724_2026Fall_Part14.pdf){:target="_blank"}
 
 ### SUPERVISION FOR
 
