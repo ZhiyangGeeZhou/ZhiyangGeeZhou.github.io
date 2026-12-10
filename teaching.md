@@ -37,6 +37,10 @@ Lecture Notes:
 [13](attach/UWM/UWM_PH724_2026Fall_Part13.pdf){:target="_blank"}
 [14](attach/UWM/UWM_PH724_2026Fall_Part14.pdf){:target="_blank"}
 
+### COURSES PENDING
+
+- [PH 718 Data Management and Visualization in R](attach/UWM/Syllabus_UWM_PH718_2027Spring.pdf){:target="_blank"}  
+
 ### SUPERVISION FOR
 
 - Cole Little (2025--, M.Sc. in Biostatistics, uwm.edu)
